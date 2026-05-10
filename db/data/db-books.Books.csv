@@ -1,0 +1,6 @@
+ID,title,author,price,publisheDate,digitalCopy
+1a2b3c4d-1111-2222-3333-444455556666,The Art of Programming,Donald Knuth,129.99,1973-01-01T00:00:00,true
+2b3c4d5e-7777-8888-9999-000011112222,Clean Code,Robert C. Martin,49.95,2008-08-01T00:00:00,true
+3c4d5e6f-3333-4444-5555-666677778888,The Pragmatic Programmer,Andrew Hunt; David Thomas,59.5,1999-10-30T00:00:00,false
+4d5e6f7g-9999-aaaa-bbbb-ccccdddd1111,Introduction to Algorithms,Thomas H. Cormen,89.0,2009-07-31T00:00:00,true
+5e6f7g8h-aaaa-bbbb-cccc-ddddeeee2222,Design Patterns,Erich Gamma; Richard Helm; Ralph Johnson; John Vlissides,75.25,1994-10-21T00:00:00,false
